@@ -1,0 +1,184 @@
+@import "@radix-ui/colors/violet-dark.css";
+@import "@radix-ui/colors/violet-dark-alpha.css";
+
+.container {
+  position: relative;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-sizing: border-box;
+  padding: 10px 16px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  background-color: #07070a;
+  background-image:
+    radial-gradient(
+      120% 100% at 50% -40%,
+      rgba(139, 92, 246, 0.14),
+      transparent 60%
+    );
+  color: rgba(255, 255, 255, 0.9);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  min-height: 22px;
+}
+
+.headerGroup {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.label {
+  font-size: 9.5px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.timeValue {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+.frameInfo {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.65);
+  font-variant-numeric: tabular-nums;
+}
+
+.frameSlash {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.controls {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.playButton {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-top: -5px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease, border-color 120ms ease,
+    background 120ms ease;
+}
+
+.playButton:hover {
+  border-color: rgba(167, 139, 250, 0.55);
+  background:
+    linear-gradient(180deg, rgba(167, 139, 250, 0.18), rgba(139, 92, 246, 0.08));
+  box-shadow: 0 0 14px rgba(139, 92, 246, 0.45);
+  transform: scale(1.04);
+}
+
+.playButton:active {
+  transform: scale(0.96);
+}
+
+.playButton:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 2px #07070a,
+    0 0 0 4px rgba(139, 92, 246, 0.8);
+}
+
+.playButton svg {
+  transform: translateX(1px);
+}
+
+.scrubber {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.SliderRoot {
+  position: relative;
+  display: flex;
+  align-items: center;
+  user-select: none;
+  touch-action: none;
+  width: 100%;
+  height: 18px;
+}
+
+.SliderTrack {
+  position: relative;
+  flex-grow: 1;
+  height: 4px;
+  border-radius: 2px;
+  background-color: rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+  overflow: hidden;
+}
+
+.SliderRange {
+  position: absolute;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    var(--violet-9, #6e56cf) 0%,
+    var(--violet-11, #b39dfc) 70%,
+    #ffffff 100%
+  );
+}
+
+.SliderThumb {
+  display: block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow:
+    0 0 0 2px rgba(0, 0, 0, 0.7),
+    0 0 12px rgba(139, 92, 246, 0.55);
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.SliderThumb:hover {
+  transform: scale(1.08);
+  box-shadow:
+    0 0 0 2px rgba(0, 0, 0, 0.7),
+    0 0 16px rgba(139, 92, 246, 0.75);
+}
+
+.SliderThumb:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 2px #07070a,
+    0 0 0 4px rgba(139, 92, 246, 0.8),
+    0 0 18px rgba(139, 92, 246, 0.75);
+}
+
+.axis {
+  display: block;
+  width: 100%;
+  margin-top: 2px;
+  overflow: visible;
+  transform: scale(99.8%) translateX(0.2%);
+}

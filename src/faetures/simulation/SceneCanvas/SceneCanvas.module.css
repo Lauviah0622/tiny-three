@@ -1,0 +1,29 @@
+
+.canvas {
+  & canvas {
+    height: 100%;
+    width: 100%;
+  }
+}
+
+.scene {
+  position: relative;
+  grid-area: scene;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  background:
+    radial-gradient(
+      80% 80% at 50% 50%,
+      rgba(139, 92, 246, 0.06),
+      transparent 70%
+    ),
+    #06060a;
+  overflow: hidden;
+
+  .stat {
+    position: absolute !important;
+    bottom: 0 !important;
+    right: 0 !important;
+    transform: translate(-40px, -24px);
+  }
+}

@@ -9,17 +9,30 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@radix-ui/colors": "^3.0.0",
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.6.1",
+    "@types/three": "^0.184.1",
+    "@visx/axis": "^4.0.0",
+    "@visx/scale": "^4.0.0",
+    "clsx": "^2.1.1",
+    "luxon": "^3.7.2",
     "next": "16.2.9",
+    "radix-ui": "^1.6.0",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "three": "^0.184.0",
+    "zustand": "^5.0.14"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/luxon": "^3.7.1",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.9",
+    "postcss-import": "^16.1.1",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

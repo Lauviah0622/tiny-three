@@ -1,0 +1,124 @@
+.viewer {
+  display: grid;
+  grid-template-areas:
+    'topbar topbar  topbar'
+    'left   scene   right'
+    'footer footer  footer';
+  grid-template-columns: 260px 1fr 320px;
+  grid-template-rows: 44px 1fr 96px;
+  gap: 10px;
+  padding: 10px;
+  height: 100%;
+  box-sizing: border-box;
+  background-color: #050507;
+  background-image:
+    radial-gradient(
+      80% 60% at 50% 0%,
+      rgba(139, 92, 246, 0.10),
+      transparent 70%
+    ),
+    radial-gradient(
+      60% 60% at 0% 100%,
+      rgba(56, 189, 248, 0.05),
+      transparent 70%
+    );
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.topbar {
+  grid-area: topbar;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 14px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(4px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brandDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #a78bfa;
+  box-shadow: 0 0 10px rgba(167, 139, 250, 0.8);
+}
+
+.brandTitle {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  color: #ffffff;
+}
+
+.topbarMeta {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.metaLabel {
+  font-size: 9.5px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.metaValue {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.85);
+  font-variant-numeric: tabular-nums;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.02);
+  overflow: hidden;
+}
+
+.panelHeader {
+  padding: 10px 14px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  background-color: rgba(255, 255, 255, 0.015);
+}
+
+.panelBody {
+  flex: 1;
+  min-height: 0;
+  padding: 12px 14px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.8);
+  overflow: auto;
+}
+
+.left {
+  grid-area: left;
+}
+
+.right {
+  grid-area: right;
+}
+
+
+.footer {
+  grid-area: footer;
+  display: flex;
+  min-height: 0;
+}
